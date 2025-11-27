@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CV – Nicolas Cassard</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=IBM+Plex+Mono:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+ :root {
+   --bg: #0a0b0a;
+   --bg-texture: radial-gradient(circle at 20% 30%, #0f120f 0%, #0a0b0a 80%);
+   --card: rgba(18, 20, 18, 0.85);
+   --text: #eef5ee;
+   --sub: #9ea7a0;
+   --accent: #9aff6f;
+   --accent-glow: 0 0 8px rgba(154,255,111,0.35);
+   --radius: 6px;
+   --transition: 0.35s ease;
+ }
+ body {
+   margin: 0;
+   font-family: 'Inter', sans-serif;
+   background: var(--bg-texture);
+   color: var(--text);
+   backdrop-filter: blur(3px);
+ }
+ .wrapper {max-width: 920px;margin:auto;padding:50px 24px 80px;}
+ header {text-align:center;margin-bottom:70px;}
+ header h1 {font-size:3.4rem;margin:0 0 10px;letter-spacing:1px;text-shadow:var(--accent-glow);} 
+ .subtitle {font-size:1.25rem;color:var(--sub);} 
+ h2 {font-size:1.9rem;color:var(--accent);margin:45px 0 22px;text-shadow:var(--accent-glow);} 
+ .card {
+   background:var(--card);
+   padding:28px;
+   border-radius:var(--radius);
+   margin-bottom:28px;
+   border:1px solid rgba(255,255,255,0.07);
+   box-shadow:0 0 12px rgba(0,0,0,0.35);
+   position:relative;
+   overflow:hidden;
+ }
+ .card:before {
+   content:"";
+   position:absolute;
+   top:-40%;left:-40%;
+   width:180%;height:180%;
+   background:conic-gradient(rgba(154,255,111,0.05), transparent);
+   animation:spin 22s linear infinite;
+   pointer-events:none;
+ }
+ @keyframes spin {from{transform:rotate(0);}to{transform:rotate(360deg);}}
+ .skills-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;}
+ .skill {background:rgba(18,20,18,0.75);padding:18px;border-radius:var(--radius);border:1px solid rgba(255,255,255,0.08);}
+ .timeline {position:relative;margin-left:26px;border-left:2px solid var(--accent);padding-left:26px;}
+ .tl-item {margin-bottom:30px;display:flex;gap:14px;align-items:flex-start;}
+ .tl-icon {font-size:1.5rem;color:var(--accent);filter:drop-shadow(0 0 4px rgba(154,255,111,0.4));} 
+ #themeToggle {position:fixed;top:20px;right:20px;padding:10px 14px;border-radius:10px;background:var(--card);color:var(--text);border:1px solid rgba(255,255,255,0.1);cursor:pointer;}
+</style>
+</head>
+<body>
+<button id="themeToggle">Mode clair</button>
+<div class="wrapper">
+<header>
+  <h1>Nicolas Cassard</h1>
+  <div class="subtitle">Tech · Éco‑transition · Maker low‑tech futuriste ⚙️💻🔧</div>
+</header>
+
+<section class="card">
+  <h2>Parcours</h2>
+  <div class="timeline">
+
+    <div class="tl-item"><div class="tl-icon">📡</div>
+      <div>
+        <strong>Technicien maintenance radar – Armée de l’Air (1999–2004, Reims)</strong><br>
+        Maintien en condition opérationnelle des installations de contrôle aérien & aides à la navigation. Solide base systèmes, rigueur militaire.
+      </div>
+    </div>
+
+    <div class="tl-item"><div class="tl-icon">✈️</div>
+      <div>
+        <strong>Compagnon polyvalent – Airbus (2005–2010, Montoir de Bretagne dont 2007–2010 détaché Hambourg)</strong><br>
+        Ajusteur cellule, mécanicien systèmes, électricien avion. Vision globale aéronef, travail haute précision.
+      </div>
+    </div>
+
+    <div class="tl-item"><div class="tl-icon">🔍</div>
+      <div>
+        <strong>Quality Conformance Manager – Airbus (2010–2016, dont 2012–2014 détaché Toulouse)</strong><br>
+        Pilotage d’actions correctives A320 & A350. <em>Coordinateur technique d’une prestation de 40 inspecteurs qualité</em> (2 M€/an). Traitement non‑conformités complexes.
+      </div>
+    </div>
+
+    <div class="tl-item"><div class="tl-icon">👥</div>
+      <div>
+        <strong>Manager Production – Airbus (2016–2020)</strong><br>
+        Management opérationnel de 35 opérateurs structure (ligne A320). Organisation, sécurité, performance, résolutions techniques.
+      </div>
+    </div>
+
+    <div class="tl-item"><div class="tl-icon">📁</div>
+      <div>
+        <strong>Chargé d’affaires techniques – Airbus (2020–aujourd’hui)</strong><br>
+        Gestion chantiers d’aménagement, prévention SSE, interface multi‑métiers. <em>Coordinateur technique d’une équipe 2–3 ingénieurs consultants</em>. Environ 1 M€ d’acquisitions annuelles.
+        <br>Contribution notable : <strong>développement d’une machine de lavage industrielle</strong> pour nettoyage de flexibles d’aspiration (A350) – co‑conception avec PME spécialisée.
+      </div>
+    </div>
+
+    <div class="tl-item"><div class="tl-icon">🌱</div>
+      <div>
+        <strong>Bascule personnelle vers l’impact environnemental</strong><br>
+        Bénévolat en recyclerie · réparation · sobriété matérielle · mobilité électrique (scooter 50cc équivalent).
+      </div>
+    </div>
+
+    <div class="tl-item"><div class="tl-icon">🔥</div>
+      <div>
+        <strong>Ancien pompier volontaire</strong><br>
+        Sens aigu du devoir, gestion situation critique, responsabilité humaine.
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="card" style="position:relative;overflow:hidden;">
+  <h2 style="color:#ffcc66;">Esprit & ADN</h2>
+  <div style="font-family:'IBM Plex Mono', monospace;font-size:1rem;line-height:1.6;">
+    <p style="margin-bottom:14px;">
+      Né dans une famille de commerçants, j’ai grandi dans l’odeur du travail vrai : celui qu’on fait debout, tôt, tard,
+      sans jamais tricher. Pas de vacances, pas de raccourcis — juste l’apprentissage du courage.
+    </p>
+    <p style="margin-bottom:14px;">
+      On ne m’attendait pas là où je suis arrivé. Alors j’ai appris par moi‑même. Toujours. Je démonte, je répare,
+      je comprends, je reconstruis. Et quand je maîtrise, je transmets.
+    </p>
+    <p style="margin-bottom:14px;">
+      Aujourd’hui, mon moteur est clair : <strong>mettre mes mains, ma tête et mon expérience au service d’un
+      futur qui mérite d’être construit</strong>. Pas pour un statut. Pas pour une étiquette. Pour mes enfants. Pour preuve.
+    </p>
+    <p style="margin-bottom:14px;">
+      Maker, technicien, ex‑militaire, pompier volontaire, père de cinq enfants, réparateur compulsif et obsédé par
+      l’impact réel — j’avance avec sérieux, créativité, et une envie : <strong>faire du concret qui change vraiment
+      quelque chose</strong>.
+    </p>
+  </div>
+</section>
+
+<footer style="text-align:center;margin:40px 0;color:var(--sub);font-size:0.8rem;opacity:0.6;">
+  CV – Nicolas Cassard · Version low‑tech futuriste
+</footer>
+</div>
+
+<script>
+const btn = document.getElementById('themeToggle');
+const root = document.documentElement;
+btn.addEventListener('click', () => {
+  const light = root.getAttribute('data-theme') === 'light';
+  root.setAttribute('data-theme', light ? 'dark' : 'light');
+  btn.textContent = light ? 'Mode clair' : 'Mode sombre';
+});
+</script>
+</body>
+</html>
+
